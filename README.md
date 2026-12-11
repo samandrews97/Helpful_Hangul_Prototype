@@ -1,5 +1,7 @@
 # Helpful Hangul
 
+# NOTE: This program was a prototype project with the intention of developing a greater understanding and experience with agentic programming.
+
 [![CI](https://github.com/samandrews97/Helpful_Hangul/actions/workflows/ci.yml/badge.svg)](https://github.com/samandrews97/Helpful_Hangul/actions/workflows/ci.yml)
 
 A REST API for Korean pronunciation: the 40 basic jamo (the letters of Hangul) and the sound change rules that apply when one syllable's final consonant meets the next syllable's initial consonant.
